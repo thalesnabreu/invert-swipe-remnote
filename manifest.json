@@ -1,0 +1,17 @@
+{
+  "id": "invert-swipe-remnote",
+  "name": "Mobile Swipe Inversion for Flashcards",
+  "description": "Inverts horizontal swipe behavior in the flashcard queue on mobile devices. Swipe left selects 'Recalled with effort' and swipe right selects 'Forgot', while preserving vertical swipe actions.",
+  "author": "Thales N Abreu",
+  "version": {
+    "major": 1,
+    "minor": 3,
+    "patch": 1
+  },
+  "manifestVersion": 1,
+  "enableOnMobile": true,
+  "requestNative": false,
+  "requiredScopes": [],
+  "repoUrl": "https://github.com/thalesnabreu/invert-swipe-remnote",
+  "main": "index.js"
+}
